@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-09T19:47:00.727Z",
-  "source": "fallback",
+  "updatedAt": "2026-12-10T21:42:59.772Z",
+  "source": "live",
   "region": "us-east-1",
   "gpus": [
     {
@@ -8,21 +8,24 @@
       "gpu": "8x H100 80GB",
       "pricePerHr": 55.04,
       "sustainedTokPerSec": 2600,
-      "totalMemGB": 640
+      "totalMemGB": 640,
+      "priceSource": "live"
     },
     {
       "instanceType": "p5e.48xlarge",
       "gpu": "8x H200 141GB",
-      "pricePerHr": 63.29,
+      "pricePerHr": 63.296,
       "sustainedTokPerSec": 3000,
-      "totalMemGB": 1128
+      "totalMemGB": 1128,
+      "priceSource": "live"
     },
     {
       "instanceType": "p6-b200.48xlarge",
       "gpu": "8x B200 192GB",
-      "pricePerHr": 113,
+      "pricePerHr": 113.9328,
       "sustainedTokPerSec": 5200,
-      "totalMemGB": 1536
+      "totalMemGB": 1536,
+      "priceSource": "live"
     }
   ],
   "opensearch": {
